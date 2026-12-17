@@ -71,24 +71,104 @@
 </li>
 </ul>
 <h2>Representative papers</h2>
-<ul>
-<li><p><a href="https://arxiv.org/abs/2610.10749">Listen-to-Reason</a> </p>
-</li>
-<li><p><a href="https://arxiv.org/pdf/2607.20938">Controllable Content Based Recommendations</a></p>
-</li>
-<li><p><a href="https://arxiv.org/abs/2403.13086">Listenable Maps for Audio Classifiers</a></p>
-</li>
-<li><p><a href="https://arxiv.org/abs/2110.10812">REAL-M: Towards Speech Separation on Real Mixtures</a> </p>
-</li>
-<li><p><a href="https://arxiv.org/abs/2010.13154">Attention is All You Need in Speech Separation</a></p>
-</li>
-<li><p><a href="https://arxiv.org/abs/1803.04357">Learning the Base Distribution in Implicit Generative Models</a></p>
-</li>
-<li><p><a href="https://arxiv.org/abs/1710.10779">Generative Adversarial Source Separation</a></p>
-</li>
-<li><p><a href="https://papers.nips.cc/paper/5518-spectral-learning-of-mixture-of-hidden-markov-models">Spectral Learning of Mixture of HMMs</a></p>
-</li>
-</ul>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2610.34609"><img src="images/papers/audio_r1.png" alt="Audio-R1" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2610.34609">Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks</a></b> <br />
+Jihoon Jeong, Mirco Ravanelli, Zhepei Wang, <b>Cem Subakan</b> <br />
+<i>arXiv preprint, 2026</i></p>
+<p>A reinforcement learning post-training framework that improves the reasoning of audio language models. The rewards come from self-supervised audio tasks (identity detection, region inpainting and temporal ordering), whose answers are known by construction, so no human annotation is needed. It gives consistent gains across several models and benchmarks, including on downstream tasks that differ from the training tasks.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2610.10749"><img src="images/papers/listen_to_reason.png" alt="Listen-to-Reason" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2610.10749">Listen-to-Reason: Listen with Experts, Retrieve over a Graph, Reason with LLMs</a></b> <br />
+Pooneh Mousavi, Mirco Ravanelli, <b>Cem Subakan</b> <br />
+<i>arXiv preprint, 2026</i></p>
+<p>Audio-language models that fuse an audio encoder into an LLM cannot show what their answers are based on. Listen-to-Reason instead turns the audio into an explicit, human-readable tree, which a frozen text-only LLM reads to answer. Every answer can be traced back to what was heard, and the LLM can be swapped without retraining any audio component.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/pdf/2607.20938"><img src="images/papers/ccbr.png" alt="CCBR" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/pdf/2607.20938">Controllable and Content-Based Recommendations</a></b> <br />
+Fırat Öncel, Jihoon Jeong, Emiliano Penaloza, Mirco Ravanelli, Laurent Charlin, <b>Cem Subakan</b> <br />
+<i>NeurIPS 2026</i></p>
+<p>A recommendation framework that describes each user with a text profile, inferred directly from item contents (images, audio or video). Users can steer their recommendations by editing this text, while the performance stays competitive with standard models that rely on latent representations.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2505.18517"><img src="images/papers/listen.png" alt="LiSTEN" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2505.18517">LiSTEN: Learning Soft Token Embeddings for Neural Audio LLMs</a></b> <br />
+Pooneh Mousavi*, Shubham Gupta*, <b>Cem Subakan</b>, Mirco Ravanelli (* equal contribution) <br />
+<i>Interspeech 2025</i></p>
+<p>A framework for adapting LLMs to speech and audio tasks. For each input, LiSTEN dynamically selects soft prompts from a learnable pool, which balances general and task-specific knowledge in a multitask setting. It achieves competitive performance with fewer trainable parameters and a single training stage, and looking at which prompts are selected helps interpret how the tasks relate to each other.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2405.17615"><img src="images/papers/lmac_zs.png" alt="LMAC-ZS" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2405.17615">Listenable Maps for Zero-Shot Audio Classifiers</a></b> <br />
+Francesco Paissan, Luca Della Libera, Mirco Ravanelli, <b>Cem Subakan</b> <br />
+<i>NeurIPS 2024</i></p>
+<p>We extend listenable maps to zero-shot audio classifiers such as CLAP, where the classes are defined by text prompts. To the best of our knowledge, this is the first decoder-based posthoc interpretation method for this setting. The explanations remain faithful to the decisions of the model, and correlate well with different text prompts.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2410.05581"><img src="images/papers/adaptation_odyssey.png" alt="Adaptation Odyssey in LLMs" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2410.05581">Adaptation Odyssey in LLMs: Why Does Additional Pretraining Sometimes Fail to Improve?</a></b> <br />
+Fırat Öncel, Matthias Bethge, Beyza Ermis, Mirco Ravanelli, <b>Cem Subakan</b>, Çağatay Yıldız <br />
+<i>EMNLP 2024</i></p>
+<p>We show that additional pretraining of an LLM on a text domain can degrade its perplexity on the test portion of that same domain. The degradation correlates with how similar the domain is to the original pretraining data, and is caused by a handful of tokens that are not informative about the domain.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2310.12858"><img src="images/papers/audio_editing.png" alt="Audio Editing with Non-Rigid Text Prompts" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2310.12858">Audio Editing with Non-Rigid Text Prompts</a></b> <br />
+Francesco Paissan, Luca Della Libera, Zhepei Wang, Paris Smaragdis, Mirco Ravanelli, <b>Cem Subakan</b> <br />
+<i>Interspeech 2024</i></p>
+<p>We edit audio recordings with free-form text prompts, using latent diffusion models. A fine-tuning step on the diffusion model makes the edits more faithful to the input audio. The method outperformed state-of-the-art neural audio editing pipelines on addition, style transfer and inpainting, and obtained a higher user preference than several baselines.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2403.13086"><img src="images/papers/lmac.png" alt="L-MAC" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2403.13086">Listenable Maps for Audio Classifiers</a></b> <br />
+Francesco Paissan, Mirco Ravanelli, <b>Cem Subakan</b> <br />
+<i>ICML 2024</i> (<b>Oral</b>)</p>
+<p>A posthoc interpretation method that explains the decisions of audio classifiers with explanations you can listen to. A decoder on top of the pretrained classifier learns to mask the audio so that only the parts relevant to the decision remain. The explanations are more faithful than those of several gradient and masking-based methods, and are preferred by users on average.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2205.07390"><img src="images/papers/continual_ssl.png" alt="Continual self-supervised learning" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2205.07390">Learning Representations for New Sound Classes With Continual Self-Supervised Learning</a></b> <br />
+Zhepei Wang, <b>Cem Subakan</b>, Xilin Jiang, Junkai Wu, Efthymios Tzinis, Mirco Ravanelli, Paris Smaragdis <br />
+<i>IEEE Signal Processing Letters, 2022</i></p>
+<p>A framework for sound recognition systems that continually incorporate new sound classes, where the encoder is updated without relying on labeled data. We observe that similarity-based self-supervised learning is robust to forgetting even without any explicit mechanism against it, and performs similarly to several distillation-based continual learning methods.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2110.10812"><img src="images/papers/realm.png" alt="REAL-M" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2110.10812">REAL-M: Towards Speech Separation on Real Mixtures</a></b> <br />
+<b>Cem Subakan</b>, Mirco Ravanelli, Samuele Cornell, François Grondin <br />
+<i>ICASSP 2022</i></p>
+<p>Speech separation models are mostly evaluated on synthetic mixtures. We release REAL-M, a crowd-sourced dataset of real-life mixtures, and a neural estimator that predicts the separation quality (SI-SNR) without needing the ground truth sources. Its predictions correlate well with human opinions.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2010.13154"><img src="images/papers/sepformer.png" alt="SepFormer" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2010.13154">Attention is All You Need in Speech Separation</a></b> <br />
+<b>Cem Subakan</b>, Mirco Ravanelli, Samuele Cornell, Mirko Bronzi, Jianyuan Zhong <br />
+<i>ICASSP 2021</i></p>
+<p>We propose the SepFormer, an RNN-free Transformer architecture for speech separation that learns short and long-term dependencies with a multi-scale approach. It achieved state-of-the-art performance on WSJ0-2mix and WSJ0-3mix, while being faster and less memory-demanding than the systems with comparable performance.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/1710.10779"><img src="images/papers/gan_separation.png" alt="Generative Adversarial Source Separation" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/1710.10779">Generative Adversarial Source Separation</a></b> <br />
+<b>Cem Subakan</b>, Paris Smaragdis <br />
+<i>ICASSP 2018</i></p>
+<p>We use GANs to learn generative models of sources for source separation, without assuming a parametric output density as in NMF or autoencoders. On speech separation, a Wasserstein-GAN outperforms NMF, maximum likelihood autoencoders and variational autoencoders in terms of source to distortion ratio.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/1709.07908"><img src="images/papers/convolutive_nn.png" alt="Neural Network Alternatives to Convolutive Audio Models" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/1709.07908">Neural Network Alternatives to Convolutive Audio Models for Source Separation</a></b> <br />
+Shrikant Venkataramani*, <b>Cem Subakan</b>*, Paris Smaragdis (* equal contribution) <br />
+<i>MLSP 2017</i> (<b>Best Student Paper Award</b>)</p>
+<p>A convolutional autoencoder that acts as a neural network alternative to convolutive NMF, which models audio spectrograms using frequency templates with a temporal dimension. We also explore using a recurrent neural network in the encoder. On speech mixtures, the convolutive architecture significantly improves the separation performance over feed-forward autoencoders.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://papers.nips.cc/paper/5518-spectral-learning-of-mixture-of-hidden-markov-models"><img src="images/papers/mixture_hmm.png" alt="Mixture of HMMs" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://papers.nips.cc/paper/5518-spectral-learning-of-mixture-of-hidden-markov-models">Spectral Learning of Mixture of Hidden Markov Models</a></b> <br />
+<b>Cem Subakan</b>, Johannes Traa, Paris Smaragdis <br />
+<i>NIPS 2014</i></p>
+<p>A method of moments based learning algorithm for mixtures of HMMs, which makes learning amenable to large datasets. We show that the permutation ambiguity in the estimation can be resolved using the spectral properties of a global transition matrix, even in the presence of estimation noise.</p>
+</td></tr></table>
 <h2>Teaching </h2>
 <ul>
 <li><p><a href="https://ycemsubakan.github.io/mlsp2026.html">Machine Learning for Signal Processing (Fall 2026)</a></p>
@@ -152,7 +232,7 @@
 <td align="left"></td></tr></table>
 <div id="footer">
 <div id="footer-text">
-Page generated 2026-12-04 07:32:56 EST, by <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
+Page generated 2026-12-16 23:23:31 EST, by <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
 </div>
 </div>
 </div>
