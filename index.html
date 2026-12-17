@@ -78,8 +78,24 @@ Jihoon Jeong, Mirco Ravanelli, Zhepei Wang, <b>Cem Subakan</b> <br />
 <a href="https://arxiv.org/abs/2610.10749"><img src="images/papers/listen_to_reason.png" alt="Listen-to-Reason" width="260px" /></a>&nbsp;</td>
 <td align="left"><p><b><a href="https://arxiv.org/abs/2610.10749">Listen-to-Reason: Listen with Experts, Retrieve over a Graph, Reason with LLMs</a></b> <br />
 Pooneh Mousavi, Mirco Ravanelli, <b>Cem Subakan</b> <br />
-<i>arXiv preprint, 2026</i></p>
+<i>ICLR, 2027</i></p>
 <p>Audio-language models that fuse an audio encoder into an LLM cannot show what their answers are based on. Listen-to-Reason instead turns the audio into an explicit, human-readable tree, which a frozen text-only LLM reads to answer. Every answer can be traced back to what was heard, and the LLM can be swapped without retraining any audio component.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2605.11192"><img src="images/papers/latte.png" alt="LATTE" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2605.11192">Exploring Token-Space Manipulation in Latent Audio Tokenizers</a></b> <br />
+Francesco Paissan, Luca Della Libera, Mirco Ravanelli, <b>Cem Subakan</b> <br />
+<i>ICLR 2027</i></p>
+<p>LATTE, a latent audio tokenizer that compresses an entire utterance into a small set of global discrete tokens instead of frame-level token sequences. It keeps reconstruction quality competitive with low-bitrate speech codecs, and swapping selected latent tokens between 
+utterances changes global attributes such as speaker identity and background noise, enabling zero-shot voice conversion and denoising without task-specific editing models.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2610.36715"><img src="images/papers/smebench.png" alt="SMEBench" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2610.36715">SMEBench: Benchmarking Neural Music Editing with Synthesized MIDI Edits</a></b> <br />
+Matthieu Cervera, Francesco Paissan, Micael Antunes, Mirco Ravanelli, Ricard Marxer, <b>Cem Subakan</b> <br />
+<i>ICLR 2027</i></p>
+<p>A large-scale benchmark for neural music editing, built by applying controlled edits to MIDI performances and rendering matched source and target audio. Each example comes with an instruction, a paired reference target and edit metadata, covering twelve instrumentation, 
+articulation, dynamics and pitch edits. The paired targets make it possible to evaluate source preservation and edit correctness separately, and reveal that the choice of metric can change which editing system ranks best.</p>
 </td></tr></table>
 <table class="imgtable"><tr><td>
 <a href="https://arxiv.org/pdf/2607.20938"><img src="images/papers/ccbr.png" alt="CCBR" width="260px" /></a>&nbsp;</td>
@@ -87,6 +103,14 @@ Pooneh Mousavi, Mirco Ravanelli, <b>Cem Subakan</b> <br />
 Fırat Öncel, Jihoon Jeong, Emiliano Penaloza, Mirco Ravanelli, Laurent Charlin, <b>Cem Subakan</b> <br />
 <i>NeurIPS 2026</i></p>
 <p>A recommendation framework that describes each user with a text profile, inferred directly from item contents (images, audio or video). Users can steer their recommendations by editing this text, while the performance stays competitive with standard models that rely on latent representations.</p>
+</td></tr></table>
+<table class="imgtable"><tr><td>
+<a href="https://arxiv.org/abs/2509.22363"><img src="images/papers/faithfulness.png" alt="Faithfulness in LALMs" width="260px" /></a>&nbsp;</td>
+<td align="left"><p><b><a href="https://arxiv.org/abs/2509.22363">Investigating Faithfulness in Large Audio Language Models</a></b> <br />
+Pooneh Mousavi, Lovenya Jain, Mirco Ravanelli, <b>Cem Subakan</b> <br />
+<i>Interspeech 2026</i></p>
+<p>A framework for evaluating whether the chain-of-thought explanations of large audio language models are faithful to both the input audio and the final prediction. Using audio and reasoning interventions on Audio Flamingo 3 and Qwen2.5-Omni, we find that the reasoning usually 
+agrees with the final answer, but is not always grounded in the audio and can be vulnerable to hallucinations and adversarial perturbations.</p>
 </td></tr></table>
 <table class="imgtable"><tr><td>
 <a href="https://arxiv.org/abs/2502.04465"><img src="images/papers/focalcodec.png" alt="FocalCodec" width="260px" /></a>&nbsp;</td>
@@ -179,6 +203,8 @@ Shrikant Venkataramani*, <b>Cem Subakan</b>*, Paris Smaragdis (* equal contribut
 </ul>
 <h2>Notes from my timeline</h2>
 <ul>
+<li><p>Four of our papers are accepted to ICLR 2027!!!!</p>
+</li>
 <li><p>I got my tenure in November 2026! I will be a tenured associate prof., starting from June 2027! </p>
 </li>
 <li><p>Two of our are papers are accepted to NeurIPS 2026!</p>
@@ -235,7 +261,7 @@ Shrikant Venkataramani*, <b>Cem Subakan</b>*, Paris Smaragdis (* equal contribut
 <td align="left"></td></tr></table>
 <div id="footer">
 <div id="footer-text">
-Page generated 2026-12-16 23:59:47 EST, by <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
+Page generated 2026-12-17 08:21:04 EST, by <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
 </div>
 </div>
 </div>

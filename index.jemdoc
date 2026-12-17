@@ -55,9 +55,29 @@ A reinforcement learning post-training framework that improves the reasoning of 
 {}{img_left}{images/papers/listen_to_reason.png}{Listen-to-Reason}{260}{}{https://arxiv.org/abs/2610.10749}
 *[https://arxiv.org/abs/2610.10749 Listen-to-Reason: Listen with Experts, Retrieve over a Graph, Reason with LLMs]* \n
 Pooneh Mousavi, Mirco Ravanelli, *Cem Subakan* \n
-/arXiv preprint, 2026/
+/ICLR, 2027/
 
 Audio-language models that fuse an audio encoder into an LLM cannot show what their answers are based on. Listen-to-Reason instead turns the audio into an explicit, human-readable tree, which a frozen text-only LLM reads to answer. Every answer can be traced back to what was heard, and the LLM can be swapped without retraining any audio component.
+~~~
+
+~~~
+{}{img_left}{images/papers/latte.png}{LATTE}{260}{}{https://arxiv.org/abs/2605.11192}
+*[https://arxiv.org/abs/2605.11192 Exploring Token-Space Manipulation in Latent Audio Tokenizers]* \n
+Francesco Paissan, Luca Della Libera, Mirco Ravanelli, *Cem Subakan* \n
+/ICLR 2027/
+
+LATTE, a latent audio tokenizer that compresses an entire utterance into a small set of global discrete tokens instead of frame-level token sequences. It keeps reconstruction quality competitive with low-bitrate speech codecs, and swapping selected latent tokens between 
+utterances changes global attributes such as speaker identity and background noise, enabling zero-shot voice conversion and denoising without task-specific editing models.
+~~~
+
+~~~
+{}{img_left}{images/papers/smebench.png}{SMEBench}{260}{}{https://arxiv.org/abs/2610.36715}
+*[https://arxiv.org/abs/2610.36715 SMEBench: Benchmarking Neural Music Editing with Synthesized MIDI Edits]* \n
+Matthieu Cervera, Francesco Paissan, Micael Antunes, Mirco Ravanelli, Ricard Marxer, *Cem Subakan* \n
+/ICLR 2027/
+
+A large-scale benchmark for neural music editing, built by applying controlled edits to MIDI performances and rendering matched source and target audio. Each example comes with an instruction, a paired reference target and edit metadata, covering twelve instrumentation, 
+articulation, dynamics and pitch edits. The paired targets make it possible to evaluate source preservation and edit correctness separately, and reveal that the choice of metric can change which editing system ranks best.
 ~~~
 
 ~~~
@@ -67,6 +87,16 @@ Fırat Öncel, Jihoon Jeong, Emiliano Penaloza, Mirco Ravanelli, Laurent Charlin
 /NeurIPS 2026/
 
 A recommendation framework that describes each user with a text profile, inferred directly from item contents (images, audio or video). Users can steer their recommendations by editing this text, while the performance stays competitive with standard models that rely on latent representations.
+~~~
+
+~~~
+{}{img_left}{images/papers/faithfulness.png}{Faithfulness in LALMs}{260}{}{https://arxiv.org/abs/2509.22363}
+*[https://arxiv.org/abs/2509.22363 Investigating Faithfulness in Large Audio Language Models]* \n
+Pooneh Mousavi, Lovenya Jain, Mirco Ravanelli, *Cem Subakan* \n
+/Interspeech 2026/
+
+A framework for evaluating whether the chain-of-thought explanations of large audio language models are faithful to both the input audio and the final prediction. Using audio and reasoning interventions on Audio Flamingo 3 and Qwen2.5-Omni, we find that the reasoning usually 
+agrees with the final answer, but is not always grounded in the audio and can be vulnerable to hallucinations and adversarial perturbations.
 ~~~
 
 ~~~
@@ -181,6 +211,7 @@ A method of moments based learning algorithm for mixtures of HMMs, which makes l
  - [https://ycemsubakan.github.io/mlsp2026.html Machine Learning for Signal Processing (Fall 2026)]
 
 == Notes from my timeline
+- Four of our papers are accepted to ICLR 2027!!!!
 - I got my tenure in November 2026! I will be a tenured associate prof., starting from June 2027! 
 - Two of our are papers are accepted to NeurIPS 2026!
 - Four of our papers are accepted to Interspeech 2026!
