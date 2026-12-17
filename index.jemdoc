@@ -36,6 +36,7 @@ We currently do not have open calls. But shoot me an email if you have experienc
 - Interpretable Machine Learning, Explainability, Posthoc Interpretations
 - Audio Language Models / Multimodal Language Models, Reasoning
 - Audio Source separation / Speech Enhancement 
+- Audio / Speech Representation Learning
 - Deep Generative Models
 - Machine Learning, Statistical Learning
 
@@ -66,6 +67,15 @@ Fırat Öncel, Jihoon Jeong, Emiliano Penaloza, Mirco Ravanelli, Laurent Charlin
 /NeurIPS 2026/
 
 A recommendation framework that describes each user with a text profile, inferred directly from item contents (images, audio or video). Users can steer their recommendations by editing this text, while the performance stays competitive with standard models that rely on latent representations.
+~~~
+
+~~~
+{}{img_left}{images/papers/focalcodec.png}{FocalCodec}{260}{}{https://arxiv.org/abs/2502.04465}
+*[https://arxiv.org/abs/2502.04465 FocalCodec: Low-Bitrate Speech Coding via Focal Modulation Networks]* \n
+Luca Della Libera, Francesco Paissan, *Cem Subakan*, Mirco Ravanelli \n
+/NeurIPS 2025/
+
+A low-bitrate speech codec based on focal modulation, which compresses speech to between 0.16 and 0.65 kbps using a single binary codebook. It delivers competitive speech resynthesis and voice conversion at lower bitrates than the state-of-the-art, while preserving enough semantic and acoustic information for downstream tasks and generative modeling.
 ~~~
 
 ~~~
