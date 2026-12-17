@@ -16,13 +16,14 @@ I obtained my B.Sc. and M.Sc. degrees from [http://www.ee.boun.edu.tr Bogazici U
 
 - [https://francescopaissan.it/ Francesco Paissan] 
 - [https://www.unibo.it/sitoweb/e.mancini/en Eleonora Mancini]
+- [https://poonehmousavi.github.io/ Pooneh Mousavi] 
 - [https://mila.quebec/en/directory/firat-oncel  Firat Oncel]
 - [https://mila.quebec/en/directory/shubham-gupta Shubham Gupta]
 - [https://mila.quebec/en/directory/maab-elrashid-ahmed-mohamed-elrashid-ahmed-mohamed  Maab Elrashid]
 - [https://mila.quebec/en/directory/luca-della-libera  Luca Della Libera]
-- [https://poonehmousavi.github.io/ Pooneh Mousavi] 
 - [https://mila.quebec/en/directory/jacob-comeau Jacob Comeau]
 - [https://mila.quebec/en/directory/jihoon-jeong Jihoon Jeong(Huni)] 
+- [https://mila.quebec/en/directory/matthieu-cervera Matthieu Cervera] 
 
 Alumni
 - [https://mila.quebec/en/directory/anthony-deschenes Anthony Deschenes (Postdoc)]
@@ -33,16 +34,12 @@ We currently do not have open calls. But shoot me an email if you have experienc
 == Research Interests
 
 - Interpretable Machine Learning, Explainability, Posthoc Interpretations
-- Audio Language Models / Multimodal Language Models
-- Time series modeling
+- Audio Language Models / Multimodal Language Models, Reasoning
 - Audio Source separation / Speech Enhancement 
 - Deep Generative Models
 - Machine Learning, Statistical Learning
-- Bayesian inference
-- Non-convex optimization
-- Method of Moments based learning algorithms for Latent Variable Models
 
-== Representative papers
+== Selected Representative papers (for the full list please see my google scholar)
 
 ~~~
 {}{img_left}{images/papers/audio_r1.png}{Audio-R1}{260}{}{https://arxiv.org/abs/2610.34609}
