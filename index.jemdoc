@@ -59,7 +59,7 @@ My group develops methods to make audio and multimodal AI systems *understandabl
 -- [https://arxiv.org/abs/2403.13086 Listenable Maps], ICML 2024 Oral
 -- [https://arxiv.org/abs/2405.17615 Listenable Maps for Zero-Shot Classifiers], NeurIPS 2024
 
-- *Reasoning in audio language models*:
+- *Reasoning in multimodal language models*:
 -- Measuring whether reasoning is faithful: [https://arxiv.org/abs/2509.22363 faithfulness in audio LLMs], Interspeech 2026
 -- Grounding reasoning in the audio signal: [https://arxiv.org/abs/2603.19468 TGSR], arXiv 2026
 -- End-to-end interpretable reasoning: [https://arxiv.org/abs/2610.10749 Listen-to-Reason], ICLR 2027
