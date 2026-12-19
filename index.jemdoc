@@ -55,7 +55,7 @@ I obtained my B.Sc. and M.Sc. degrees from [http://www.ee.boun.edu.tr Bogazici U
 
 My group develops methods to make audio and multimodal AI systems *understandable, reliable and safe*, building on a long track record in speech and audio machine learning.
 
-- *Interpretability and explainability* of audio and multimodal models: Faithful explanations of what these models learn and why they decide.
+- *Explanation methods* for audio and multimodal models: Faithful explanations of what these models learn and why they decide.
 -- [https://arxiv.org/abs/2403.13086 Listenable Maps], ICML 2024 Oral
 -- [https://arxiv.org/abs/2405.17615 Listenable Maps for Zero-Shot Classifiers], NeurIPS 2024
 
