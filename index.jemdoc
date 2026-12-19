@@ -53,7 +53,11 @@ I obtained my B.Sc. and M.Sc. degrees from [http://www.ee.boun.edu.tr Bogazici U
 
 == Research
 
-My group develops methods to make audio and multimodal AI systems *understandable, reliable and safe*, building on a long track record in speech and audio machine learning.
+My group develops methods to make multimodal AI systems *explainable, reliable and safe*. More specifically, We work questions like faithfulness to the model, and data groundness.
+
+Our primary application is speech and audio, but we dabble with all sorts of multimodal data as well (e.g. videos, EEG, and so on.) ! 
+
+Here are some examples for some of our focus areas, and example papers:
 
 - *Explanation methods* for audio and multimodal models: Faithful explanations of what these models learn and why they decide.
 -- [https://arxiv.org/abs/2403.13086 Listenable Maps], ICML 2024 Oral
@@ -61,9 +65,9 @@ My group develops methods to make audio and multimodal AI systems *understandabl
 
 - *Reasoning in multimodal language models*:
 -- Measuring whether reasoning is faithful: [https://arxiv.org/abs/2509.22363 faithfulness in audio LLMs], Interspeech 2026
--- Grounding reasoning in the audio signal: [https://arxiv.org/abs/2603.19468 TGSR], arXiv 2026
+-- Grounding reasoning in the audio signal with timestamps: [https://arxiv.org/abs/2603.19468 TGSR], arXiv 2026
 -- Interpretable multimodal language model: [https://arxiv.org/abs/2610.10749 Listen-to-Reason], ICLR 2027
--- Grounding reasoning with reinforcement learning: [https://arxiv.org/abs/2610.34609 Audio-R1], arXiv 2026
+-- Grounding reasoning with reinforcement learning SSL verifiable rewards: [https://arxiv.org/abs/2610.34609 Audio-R1], arXiv 2026
 
 - *Controllable speech representation learning*:
 -- Audio tokenizers whose latent tokens can be inspected and edited: [https://arxiv.org/abs/2605.11192 LATTE], ICLR 2027
@@ -80,7 +84,7 @@ My group develops methods to make audio and multimodal AI systems *understandabl
 
 - *Trustworthy audio AI in real-world applications*:
 -- Explainable detection of AI-generated voice: [https://arxiv.org/abs/2406.10422 PDSM], Interspeech 2024; [https://arxiv.org/abs/2611.32593 Perfect Scores, Misplaced Explanations], arXiv 2026
--- Explainability for speech-based health assessment: [https://arxiv.org/abs/2411.08013 Parkinson's detection from speech], ICASSP 2025 Workshops
+-- Explainability for speech-based health assessment: [https://arxiv.org/abs/2411.08013 Explainable Parkinson's disease detection from speech], ICASSP 2025 Workshops
 -- Explainable anomaly detection: [https://arxiv.org/pdf/2601.12660 Faithful Anomaly Detection], ICASSP 2026
 
 == Selected Representative papers (for the full list please see my [https://scholar.google.com/citations?user=zXzV-0UAAAAJ&hl=en google scholar])
