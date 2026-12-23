@@ -131,7 +131,7 @@ articulation, dynamics and pitch edits. The paired targets make it possible to e
 {}{img_left}{images/papers/ccbr.png}{CCBR}{260}{}{https://arxiv.org/pdf/2607.20938}
 *[https://arxiv.org/pdf/2607.20938 Controllable and Content-Based Recommendations]* \n
 Fırat Öncel, Jihoon Jeong, Emiliano Penaloza, Mirco Ravanelli, Laurent Charlin, *Cem Subakan* \n
-/NeurIPS 2026/
+/NeurIPS 2026/ [https://firatoncel.github.io/ccbr/Demo.mp4 Demo video] [https://mila.quebec/en/article/controllable-and-content-based-recommendations Blog post]
 
 A recommendation framework that describes each user with a text profile, inferred directly from item contents (images, audio or video). Users can steer their recommendations by editing this text, while the performance stays competitive with standard models that rely on latent representations.
 ~~~
